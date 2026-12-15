@@ -324,21 +324,7 @@ body.qz .tag{background:#ffffff12;color:#c9cfdd}
 .ptx{color:var(--mu);font-size:16px;min-height:24px}
 .pchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.pchips span{border:1px solid #ffffff1f;border-radius:20px;padding:6px 14px;font-size:13px;font-weight:700;color:#c9cfdd}
 .phint{max-width:320px;font-size:13px}
-body.pro{--tx:#f2f4f8;--mu:#8b93a7;--ln:#ffffff14;background:#0a0c10!important}
-body.pro::before{display:none}
-body.pro::after{background:radial-gradient(45% 35% at 12% 6%,#e8d5a80f,#0000),radial-gradient(40% 30% at 92% 88%,#34e0a10f,#0000)!important;animation:none}
-body.pro header img{box-shadow:none}
-body.pro header b{background-image:linear-gradient(90deg,#e8d5a8,#fff3d6,#e8d5a8)}
-body.pro .pill{background:#ffffff0a;border-color:#ffffff1c;box-shadow:none}body.pro header .pill svg{color:#e8d5a8}
-body.pro .pill.avb{background:#1b1f2a;border:1px solid #ffffff2a;box-shadow:none}
-body.pro nav{background:#0f1218f5;border-color:#ffffff14}
-body.pro nav .on{color:#e8d5a8;text-shadow:none}body.pro nav .on svg{filter:none}body.pro nav .on::after{background:#e8d5a8;box-shadow:none}
-@media(min-width:760px){body.pro nav .on{background:#ffffff0d;box-shadow:inset 3px 0 0 #e8d5a8}}
-body.pro .menu{background:#14171f;border-color:#ffffff1f;box-shadow:0 18px 40px #000b}
 .pro-wrap{display:grid;gap:12px;margin-top:12px}.pro-wrap>.card{margin-top:0}
-body.pro .card{background:#12151c;border:1px solid #ffffff14;box-shadow:none;border-radius:20px}
-body.pro .bar{background:#ffffff14;height:6px;box-shadow:none}body.pro .bar i{background:#3ee6a8;box-shadow:none;animation:none}
-body.pro h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e8d5a8;font-weight:800;margin-bottom:12px}
 .pid{position:relative;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:24px 20px 20px}
 .pav{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;border:1.5px solid #e8d5a8;padding:3px;font-family:'Iowan Old Style','Palatino Linotype',Georgia,serif;font-size:34px;color:#e8d5a8;background:#1a1d26;overflow:hidden}
 .pav img{width:100%;height:100%;border-radius:50%;object-fit:cover}
@@ -350,22 +336,32 @@ body.pro h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#
 .kvs{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;border-top:1px solid #ffffff14;padding-top:16px}
 .kv small{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6f7790;margin-bottom:2px}.kv b{font-size:14px;font-weight:700;overflow-wrap:anywhere}
 .lvb{grid-column:1/-1}.lvb .row small{color:#8b93a7;font-weight:700}.lvb .bar{margin-top:8px}
-body.pro .b.ghost{background:none;color:#f2f4f8;border:1px solid #ffffff2a;box-shadow:none;min-height:40px;border-radius:12px;font-weight:700;padding:6px 14px}
-body.pro .b.ghost.ed{position:absolute;top:16px;right:16px;width:40px;height:40px;padding:0;border-radius:50%}
 .pstats{display:grid;grid-template-columns:repeat(4,1fr);padding:18px 4px}
 .sv{text-align:center;padding:0 4px;border-right:1px solid #ffffff14}.sv:last-child{border:0}
 .sv b{display:block;font-family:'Iowan Old Style','Palatino Linotype',Georgia,serif;font-size:28px;font-weight:600;line-height:1.1}
 .sv small{display:block;margin-top:4px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6f7790;line-height:1.3}
-body.pro .ring.fx{width:84px;height:84px;filter:none;background:conic-gradient(#3ee6a8 calc(var(--p)*1%),#ffffff14 0)}body.pro .ring.fx span{width:68px;height:68px;font-size:18px;background:#12151c}
 .pro-wrap .big{font-family:'Iowan Old Style','Palatino Linotype',Georgia,serif;font-size:26px;font-weight:600}
 .bdg2{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .bd2{text-align:center;font-size:11px;line-height:1.3;color:#5f6679}
 .bd2 span{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 6px;border-radius:50%;border:1.5px solid #ffffff1c}.bd2 span svg{width:20px;height:20px}
 .bd2.on{color:#e8d5a8}.bd2.on span{border-color:#e8d5a8;background:#e8d5a812}
 .al{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #ffffff12}.al:first-of-type{border-top:0}
-body.pro .xpg{color:#3ee6a8;text-shadow:none;font-weight:800}
-body.pro .tag{background:#ffffff10;color:#c9cfdd}
 @media(min-width:760px){.pro-wrap{grid-template-columns:1fr 1fr}.pro-wrap>.pid,.pro-wrap>.pstats{grid-column:1/-1}}
+/* ===== v10: profile uses the same look as the rest of the app ===== */
+.pro-wrap{margin-top:12px}
+.pav{border:3px solid transparent;padding:0;background:linear-gradient(#18265a,#18265a) padding-box,linear-gradient(135deg,#38bdf8,#2f6bff) border-box;color:#fff;font-family:inherit;font-weight:900;font-size:34px;box-shadow:0 0 22px #3d6bff55}
+.pav img{border-radius:50%}
+.plv{color:#7dd3fc;letter-spacing:.1em}
+.pid h2{font-family:inherit;font-weight:900;font-size:24px;letter-spacing:0}
+.quote{font-family:inherit;font-style:italic;font-weight:600;color:#c9d4ff;font-size:15px;border-left:3px solid #38bdf8}.quote.empty{color:#7e8bbd}
+.kvs{border-top:1px solid var(--ln)}.kv small{color:var(--mu)}
+.sv{border-right:1px solid var(--ln)}.sv:last-child{border:0}.sv b{font-family:inherit;font-weight:900;font-size:26px;color:#fff}.sv small{color:var(--mu)}
+.bd2{color:#6f7cae}.bd2 span{border-color:#ffffff1f}
+.bd2.on{color:#7dd3fc}.bd2.on span{border-color:#38bdf8;background:#38bdf81f;box-shadow:0 0 14px #38bdf855}
+.pro-wrap .big{font-family:inherit;font-weight:900}
+.b.ghost{background:#ffffff14;color:var(--tx);border:1px solid #ffffff2a;box-shadow:none;min-height:40px;border-radius:12px;font-weight:800;padding:6px 14px}
+.b.ghost.ed{position:absolute;top:16px;right:16px;width:40px;height:40px;padding:0;border-radius:50%}
+.al{border-top:1px solid var(--ln)}
 </style></head><body><div id="app">Yuklanmoqda…</div><div id="toast"></div>
 <script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
@@ -440,7 +436,7 @@ document.addEventListener('change',async e=>{if(e.target.id!='pfile'||!e.target.
 const setPh=v=>{const el=$('#phv');if(el)el.innerHTML=/^data:image\//.test(v)?`<img src="${esc(v)}" alt="">`:ic('cam')};
 function render(){
  if(!ready)return;
- $('#app').className='';document.body.classList.remove('qz');document.body.classList.toggle('pro',tab=='m'&&!quiz&&!prep);
+ $('#app').className='';document.body.classList.remove('qz');
  if(admin)return renderAdmin();
  if(!user)return $('#app').innerHTML=`<div style="text-align:center;padding-top:80px"><img class="logo" src="${ICON}" style="width:120px;border-radius:26px" alt=""><h2>SAT Math 750+</h2><p class="mu">Davom etish uchun Google hisobingiz bilan kiring.</p><button class="b w" data-a="login">Google orqali kirish</button></div>`;
  if(!me)return signup();
